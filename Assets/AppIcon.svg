@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Image to PDF</title>
+  <defs>
+    <linearGradient id="tile" x1="0.18" y1="0" x2="0.86" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#279a9d"/><stop offset="0.52" stop-color="#156477"/><stop offset="1" stop-color="#12334d"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0.35" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fffffb"/><stop offset="1" stop-color="#e4f1ec"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0.24" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ff955f"/><stop offset="1" stop-color="#ffdeb0"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0.9" y1="0.1" x2="0.1" y2="1">
+      <stop stop-color="#edf7f1"/><stop offset="1" stop-color="#a1c5c3"/>
+    </linearGradient>
+    <clipPath id="window"><rect x="379" y="402" width="326" height="229" rx="23"/></clipPath>
+  </defs>
+  <!-- The inset tile leaves the optical margin used by macOS app icons. -->
+  <rect x="101" y="113" width="822" height="820" rx="183" fill="#092831" opacity="0.09"/>
+  <rect x="100" y="106" width="824" height="824" rx="184" fill="#092831" opacity="0.14"/>
+  <rect x="100" y="98" width="824" height="824" rx="184" fill="url(#tile)"/>
+  <rect x="103" y="101" width="818" height="818" rx="181" fill="none" stroke="#dcffef" stroke-opacity="0.17" stroke-width="4"/>
+  <!-- A second print fans out from behind the page. -->
+  <g transform="rotate(-14 475 520)">
+    <rect x="270" y="265" width="384" height="483" rx="37" fill="#093d49" opacity="0.4"/>
+    <rect x="270" y="254" width="384" height="483" rx="37" fill="#a8d9ce"/>
+    <path d="M306 332q0-20 20-20h48v299h-48q-20 0-20-20z" fill="#65b2ae"/>
+  </g>
+  <path d="M370 240h251l131 131v389q0 38-38 38H370q-38 0-38-38V278q0-38 38-38z" fill="#092e42" opacity="0.32"/>
+  <path d="M370 226h251l131 131v389q0 38-38 38H370q-38 0-38-38V264q0-38 38-38z" fill="url(#paper)"/>
+  <path d="M621 226v103q0 31 32 31h99v-3z" fill="url(#fold)"/>
+  <g clip-path="url(#window)">
+    <rect x="379" y="402" width="326" height="229" fill="url(#sky)"/>
+    <circle cx="475" cy="473" r="38" fill="#fff4c5"/>
+    <path d="M373 580q46-68 87-48t74 7q38-15 77-70t100-44v213H373z" fill="#387e81"/>
+    <path d="M373 548q50-21 103 20t109 11q49-30 126-49v108H373z" fill="#184359"/>
+  </g>
+  <rect x="379" y="680" width="228" height="18" rx="9" fill="#84a9ab"/>
+  <rect x="379" y="720" width="148" height="14" rx="7" fill="#b0cac7"/>
+</svg>
